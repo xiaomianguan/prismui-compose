@@ -304,7 +304,7 @@ private fun EnterItem(delayMillis: Long, content: @Composable () -> Unit) {
     FadeSlideEnterTransition(animation, distance = ENTER_RISE, horizontal = false) { content() }
 }
 
-/** Overrides EmptyIllustration's random picks: entrance, shape, layout. For tests and showcases. */
+/** Overrides EmptyIllustration's random picks: entrance, shape, layout. For tests. */
 val LocalIllustrationPicks = compositionLocalOf<Triple<Int, Int, Int>?> { null }
 
 /** The shape and accents an empty state draws its glyph on. */

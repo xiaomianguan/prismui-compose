@@ -1,0 +1,18 @@
+prismui-compose is a Jetpack Compose port of prism_ui
+(https://github.com/chen08209/prism_ui), licensed under the GNU General
+Public License v3.0. This port is distributed under the same license; see
+LICENSE.
+
+It contains code adapted from these projects, each under its own license as
+stated in the file headers:
+
+- prismui/.../hct/: material_color_utilities, Copyright 2021 Google LLC,
+  Apache License 2.0
+- prismui/.../animation/, foundation/Superellipse.kt, PressSparkle.kt
+  (ink_sparkle.frag): Flutter, Copyright The Flutter Authors,
+  BSD 3-Clause License
+- prismui/.../PagedSheet.kt (NavigatorResizable): navigator_resizable,
+  Copyright (c) 2024 Daichi Fujita, MIT License
+
+The sample app's glyphs (sample/.../AppGlyphs.kt) come from FlClash
+(https://github.com/Vialibrex/FlClash), GNU General Public License v3.0.

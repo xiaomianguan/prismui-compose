@@ -5,5 +5,3 @@ local.properties
 *.iml
 .kotlin/
 captures/
-flutter_showcase/build/
-flutter_showcase/.dart_tool/

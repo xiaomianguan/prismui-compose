@@ -287,7 +287,7 @@ fun SettingsTab() {
 @Composable
 fun AboutPage() {
     val rows = listOf(
-        "Version" to "1.0",
+        "Version" to "0.1.3",
         "Library" to "prismui (Compose)",
         "Ported from" to "prism_ui (Flutter)",
         "Layout after" to "miuix example",

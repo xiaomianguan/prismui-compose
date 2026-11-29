@@ -1,7 +1,5 @@
 package com.prismui
 
-import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.layout.positionInRoot
 
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.InlineTextContent
@@ -160,24 +158,7 @@ internal fun ExactSize.record(r: TextLayoutResult) {
  * (Impeller then snaps each glyph's hinted bounds to the pixel grid; hwui
  * draws unhinted glyphs, so ink can differ within a pixel per glyph.)
  */
-internal fun Modifier.snapBaseline(exact: ExactSize, label: Any? = null): Modifier = this
-    .then(
-        if (PrismDebug.dumpText) Modifier.onGloballyPositioned {
-            val p = it.positionInRoot()
-            android.util.Log.w(
-                "PRISMTXT",
-                "TEXT x=%.3f y=%.3f w=%.3f h=%.3f baseline=%.3f \"%s\"".format(
-                    p.x, p.y, exact.width, exact.height, p.y + exact.baselineShift + exact.firstBaseline,
-                    label.toString().replace('\n', ' '),
-                ),
-            )
-        } else Modifier,
-    )
+internal fun Modifier.snapBaseline(exact: ExactSize, @Suppress("UNUSED_PARAMETER") label: Any? = null): Modifier = this
     .graphicsLayer { translationY = exact.baselineShift }
 
-/** Debug switches for comparing against the Flutter library. */
-object PrismDebug {
-    /** Logs every Text's box and baseline in root pixels under the tag PRISMTXT. */
-    var dumpText = false
-}
 

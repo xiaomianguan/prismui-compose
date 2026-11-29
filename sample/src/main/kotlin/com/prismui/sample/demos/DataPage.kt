@@ -15,7 +15,7 @@ import com.prismui.*
 import com.prismui.sample.PageScaffold
 import kotlin.math.sin
 
-/** Fixed samples so both showcases draw the same chart. */
+/** Fixed samples, so the chart draws the same every time. */
 private val chartValues = List(40) { i -> (sin(i / 3.0) + 1) * 20 + (i % 7) * 3.0 }
 
 @Composable

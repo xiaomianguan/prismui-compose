@@ -22,5 +22,4 @@ dependencyResolutionManagement {
 }
 
 include(":prismui")
-include(":showcase")
 include(":sample")
