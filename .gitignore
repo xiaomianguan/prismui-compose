@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+flutter_showcase/build/
+flutter_showcase/.dart_tool/
